@@ -13,7 +13,7 @@ col1, col2 = st.columns([1, 2])
 with col1:
 
     try:
-        with open("templates\\收料通知单作数.xlsx", "rb") as template_file:
+        with open("templates/收料通知单作数.xlsx", "rb") as template_file:
 
             st.download_button(
                 label="📥 下载Excel模板",
