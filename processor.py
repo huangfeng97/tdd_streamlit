@@ -76,7 +76,7 @@ def process_excel(uploaded_file):
 
         po_rows = (
             df_po[mask]
-            .sort_values('序号')
+            .sort_values('源单单号')
         )
 
         for idx, po_row in po_rows.iterrows():
