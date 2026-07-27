@@ -130,3 +130,11 @@ server {
 ```
 
 将域名 A 记录指向服务器 IP，Nginx 会将请求转发到 8501 端口的 Streamlit 服务
+
+# 提交代码
+# 远程名	地址	说明
+# origin	github.com/huangfeng97/tdd_streamlit.git	GitHub
+# gitlab	106.52.171.38:8929/stelle/tdd_streamlit.git	GitLab
+
+git push origin   # 推送到 GitHub
+git push gitlab   # 推送到 GitLab
