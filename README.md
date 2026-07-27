@@ -129,4 +129,4 @@ server {
 }
 ```
 
-将域名 A 记录指向服务器 IP，Nginx 会将请求转发到 8501 端口的 Streamlit 服务。
+将域名 A 记录指向服务器 IP，Nginx 会将请求转发到 8501 端口的 Streamlit 服务
